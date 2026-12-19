@@ -1,6 +1,6 @@
 # Трек A · Данные и разбиение
 
-Запуск из корня проекта в PowerShell. Проверено на Windows, Python 3.11.9, CPU. Нужен curl в PATH и около 1 ГБ свободного места для данных и окружения. Архивы остаются сжатыми.
+Запуск из корня проекта в PowerShell. Для сдачи используйте Windows и Python 3.12.16 на CPU. Нужен curl в PATH и около 1 ГБ свободного места для данных и окружения. Архивы остаются сжатыми.
 
 ~~~powershell
 python -m venv .venv
@@ -35,7 +35,7 @@ for i, frame in enumerate(read_stack(train[0])):
 
 ## Участнику 4
 
-Реальная запись — data/motility_assay_sequence_01.tif. Вызов read_stack("real") возвращает все кадры. Примеры после экспорта — data/examples/real_00.tif, real_14.tif, real_29.tif. Сравнение визуальное. Раздел отчёта в reports/data.md. При слиянии скопировать файлы в корень общего проекта, объединить .gitignore и зависимости. Исключить data/ из архива и Git.
+Реальная запись — data/motility_assay_sequence_01.tif. Вызов read_stack("real") возвращает все кадры. Примеры после экспорта — data/examples/real_00.tif, real_14.tif, real_29.tif. Сравнение визуальное. Раздел отчёта в reports/data.md. Исключить data/ из архива и Git.
 
 ## Требования и контроль
 

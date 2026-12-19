@@ -9,6 +9,11 @@ __pycache__/
 .vscode/
 /predictions/
 /control/
+/dist/
+/reproduction/
+/incoming/
+/participants.local.json
+/reports/mask_check.csv
 *.tif
 *.tiff
 *.zip
