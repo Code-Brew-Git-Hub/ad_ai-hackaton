@@ -76,7 +76,7 @@ class TestData(unittest.TestCase):
         with self.assertRaises(ValueError):
             make_split(meta[:-1]+meta[:1])
 
-    @unittest.skipUnless(Path("data/S0002.zip").exists(), "Download data first")
+    @unittest.skipUnless(Path("data/S0002.zip").exists() and Path("data/motility_assay_sequence_01.tif").exists(), "Download data first")
     def test_release(self):
         x, mask = read_pair("S0002", 0)
         self.assertEqual((x.min(), x.max(), mask.sum()), (82, 662, 4018))
